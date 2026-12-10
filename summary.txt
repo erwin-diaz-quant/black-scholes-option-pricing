@@ -1,0 +1,8 @@
+Black-Scholes Option Pricing
+Stock price: $137.50
+Strike price: $145.00
+Risk-free rate: 4.25%
+Volatility: 23.80%
+Time to maturity: 1.5 years
+Call price: $16.59
+Put price: $15.13
